@@ -68,13 +68,13 @@ class TestModels:
 class TestGitHubProvider:
 
     def test_parse_repo_url_full(self):
-        owner, repo = parse_repo_url("https://github.com/cdelhierro5/devmind")
-        assert owner == "cdelhierro5"
+        owner, repo = parse_repo_url("https://github.com/carlosdelhierrodev/devmind")
+        assert owner == "carlosdelhierrodev"
         assert repo == "devmind"
 
     def test_parse_repo_url_short(self):
-        owner, repo = parse_repo_url("cdelhierro5/devmind")
-        assert owner == "cdelhierro5"
+        owner, repo = parse_repo_url("carlosdelhierrodev/devmind")
+        assert owner == "carlosdelhierrodev"
         assert repo == "devmind"
 
     def test_parse_repo_url_with_git(self):

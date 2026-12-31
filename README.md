@@ -4,7 +4,7 @@
 
 Give DevMind a task and a GitHub repository. Six specialized agents collaborate to research the codebase, search the web for docs and best practices, design a solution, implement production-ready code, validate it with a code review pass, and generate a Pull Request with full documentation.
 
-[![CI](https://github.com/cdelhierro5/devmind/actions/workflows/ci.yml/badge.svg)](https://github.com/cdelhierro5/devmind/actions/workflows/ci.yml)
+[![CI](https://github.com/carlosdelhierrodev/devmind/actions/workflows/ci.yml/badge.svg)](https://github.com/carlosdelhierrodev/devmind/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)]()
 [![Powered by](https://img.shields.io/badge/powered%20by-Claude%20Opus-orange)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
@@ -135,7 +135,7 @@ The Orchestrator classifies tasks before running:
 ### Install
 
 ```bash
-pip install git+https://github.com/cdelhierro5/devmind.git
+pip install git+https://github.com/carlosdelhierrodev/devmind.git
 ```
 
 ### Set API keys
@@ -287,7 +287,7 @@ result.summary()           # human-readable summary string
 All 48 tests run without API keys — they use mocked Anthropic responses.
 
 ```bash
-git clone https://github.com/cdelhierro5/devmind
+git clone https://github.com/carlosdelhierrodev/devmind
 cd devmind
 pip install -e .
 pytest tests/ -v
@@ -362,7 +362,7 @@ GitHub token needs `repo` scope for private repos or `public_repo` for public.
 New agents, providers, and task examples are especially welcome.
 
 ```bash
-git clone https://github.com/cdelhierro5/devmind
+git clone https://github.com/carlosdelhierrodev/devmind
 cd devmind
 pip install -e .
 pytest tests/ -v   # 48 should pass
